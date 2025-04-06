@@ -9,6 +9,10 @@ OpenAI's Realtime API is a powerful WebRTC-based feature that enables truly conv
 
 This integration in Voice Chat AI represents the cutting edge of conversational AI, moving beyond the typical "wait your turn" model of interaction to a more fluid and natural conversation style.
 
+
+https://github.com/user-attachments/assets/d6ed3c62-fe07-418c-9708-673f21fcf5c2
+
+
 ## How It Works
 
 The Realtime API integration in Voice Chat AI works through these steps:
