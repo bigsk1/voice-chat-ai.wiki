@@ -1,5 +1,3 @@
-# Voice Chat AI Wiki
-
 
 ![voice-chat-ai](https://imagedelivery.net/WfhVb8dSNAAvdXUdMfBuPQ/ed0edfea-265d-4c23-d11d-0b5ba0f02d00/public)
 
